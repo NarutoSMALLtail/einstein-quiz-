@@ -1,0 +1,18 @@
+Question = ["einstein famous equation is_____?\n","einstein was born in ______year\n"]
+answer = ["E=mc²","1879"]
+score =0
+
+for i in range(len(question)):
+    user_ans = input(question[i]).lower()
+
+if answer[i] in user_ans:
+    print("Nice") 
+    score = 0+2
+
+else:
+    print ("wrong")
+
+print(f"Final score:{score}/{len(question)}")
+ 
+
+print("Guys,please support for my dream of becoming scientist")
